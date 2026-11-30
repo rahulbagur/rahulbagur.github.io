@@ -18,7 +18,7 @@ export default function About() {
           I'm Rahul. I work on GTM and revenue operations in Bengaluru. Most of the job is lists, sending setup, CRM rules, and the weekly numbers that say whether any of it worked.
         </p>
         <p>
-          At Team Counsel I'm the first GTM hire. I set up the outbound, ran the campaigns, onboarded the SDR, and counted the meetings by hand when the tools couldn't. Before that I spent about two years in sales and partnerships at CoinDCX and Pickcel.
+          At Team Counsel I'm the first GTM hire. I set up the outbound, ran the campaigns, onboarded the SDR, and counted the meetings by hand when the tools couldn't. There was no admin or IT person when I joined, so I also ran the tools and the ops admin until HR joined in May. I handed ops and payments to HR in July and I still look after Workspace, Slack and the shared logins. Before that I spent about two years in sales and partnerships at CoinDCX and Pickcel.
         </p>
         <p>
           When I need a tool that isn't already there, I build it by directing AI coding agents. I debug with them, and I make sure I understand how each part works. That's how the daily research brief and the lead tools got made.

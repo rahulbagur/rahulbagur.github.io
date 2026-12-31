@@ -4,7 +4,7 @@ export const linkedin = "https://www.linkedin.com/in/rahulbagur";
 export const github = "https://github.com/rahulbagur";
 
 export const salesforgeZeros =
-  "Positive and Meetings booked read 0 because replies were handled and meetings booked outside Salesforge, so they were never tagged in the tool. Actual outcomes, hand-counted from the inbox for 11 Aug to 30 Nov 2026: 55 replies (15 email, at least 40 LinkedIn), 22 positive, 18 negative, 15 neutral, 6 meetings booked from cold outbound (4 held), 1 paying client.";
+  "Positive and Meetings booked read 0 because replies were handled and meetings booked outside Salesforge, so they were never tagged in the tool. Actual outcomes, hand-counted from the inbox for 11 Aug to 30 Nov 2026: 55 replies (15 email, at least 40 LinkedIn), 22 positive, 18 negative, 15 neutral, and 1 paying client. Meetings, from the work calendar and Zoho CRM, 10 Mar to 24 Dec 2026: 46 booked, 42 held, with 39 companies.";
 
 export const tools = [
   "Instantly",
@@ -72,10 +72,10 @@ export const roles: Role[] = [
     period: "Feb 2026 to now",
     place: "Bengaluru",
     paragraphs: [
-      "It's a nine-person legal practice for startups and scale-ups, and I was the first GTM hire. I report to the founder. I set up sending domains, 13 mailboxes on 4 domains, Instantly, Apollo, Salesforge, LinkedIn capped at 30 requests a day, and Zoho CRM so event leads and landing-page leads come straight in. I've run 9,874 cold emails since February 2026. Between 11 Aug and 30 Nov 2026 I counted 55 replies (15 email, at least 40 on LinkedIn), 22 positive, 18 negative, 15 neutral, 6 meetings booked from cold outbound (4 held) and 1 paying client. Those replies are hand-counted from the inbox. They don't include Instantly, which is an earlier stretch.",
-      "On Salesforge I ran 24 sequences and 3,623 emails, at a 69.3% open rate and a 0.6% bounce, plus 778 LinkedIn requests with 209 accepted (26.9%). Instantly, January to June, was 7,623 emails across 26 campaigns, and 1,372 of those went out before 16 Feb.",
-      "I tested live sequences. First-email variant A replied at 3.9% and B at 1.0%. One LinkedIn variant was accepted at 22.0% and the other at 9.5%. Incubators replied at 8.1%, which was the best segment I had.",
-      "I also put together a daily GTM intelligence dashboard, a funding-alert automation and a landing page that writes leads into Zoho, using AI coding tools. I onboarded an SDR and gave her the tools, the ICP filters, messaging notes and a daily list. Lately I've been coaching the SDR on after-meeting follow-up and CRM status. I wrote the SDR intern job description, and I defined a new teammate's GTM, events and key-account scope for HR. I set up a Slack channel that posts a short company brief for each booked meeting, and I answered an internal review of the CRM, the sales process, the lead databases and what we need from the Zoho plan.",
+      "I was the first GTM hire at Team Counsel, a legal practice for startups and scale-ups in Bengaluru, and I work directly with the founder across GTM, ops and partnerships. When I joined there was no CRM. I built the outbound and the CRM from zero. From 10 Mar to 24 Dec 2026 I booked 46 external meetings and 42 were held, with 39 companies. Of the 42 held, 17 came from cold outbound, 20 from events including Bengaluru Tech Summit, and 5 from partnership talks and inbound. I've sent 9,874 emails since I joined on 16 Feb 2026. That is 11,246 across Instantly and Salesforge, minus 1,372 sent before I started. Between 11 Aug and 30 Nov 2026 I counted 55 replies, 22 of them positive, and one became the first paying client, a Fractional General Counsel client. I sourced that client. The founder led the sales call.",
+      "There was no CRM, no sending domains and no sequencing tool. I set up the sending domains and mailboxes, Apollo lists into Salesforge, LinkedIn automation live on 14 Oct 2026 at 30 requests a day, and a Zoho CRM rollout to the team from 23 to 30 Oct 2026, with event and landing-page leads routed into it. Salesforge, 11 Aug to 16 Nov 2026, had a 69.3% open rate. LinkedIn was 778 connection requests and 209 accepted, 26.9%.",
+      "I tested live sequences. One first-email variant replied at 3.9% and the other at 1.0%, about 4 times as often. One LinkedIn variant was accepted at 22.0% and the other at 9.5%. Incubators replied at 8.1%, which was the best segment I had.",
+      "With AI coding tools I built a daily GTM intelligence dashboard, live in October 2026, a funding-alert automation in August 2026, a founder-event landing page in November 2026 with its form wired to the CRM, and a Slack channel plus automation that sends a company brief for each booked meeting. I trained the SDR and I direct that work: tools, ICP filters, messaging, after-meeting follow-up and CRM status. I wrote the SDR intern job description, and I defined a new teammate's GTM, events and key-account scope for HR.",
       "When I joined in February there was no admin or IT person. I ran IT, the tools and the ops admin until HR joined in May, and I kept a large share of it after that. I handed ops and payments to HR in July. I set up Google Workspace in late February, starting with the team-counsel.com workspace and teammate accounts so people could send email and Meet invites from it. I took over the domain registrar, did the domain setup, and stood up the outbound mailboxes. In April I bought more company domains. I created and looked after company mailboxes, stopped the ones nobody was using, and later restored one with the registrar's support. I proposed the shared Drive folders, then moved the files onto the company Workspace. I also set up Zoho Vault for shared logins and checked domains and reputation.",
       "I designed the Slack channel names that are still in use, and I connected Instantly and a funding-alerts bot. I look after sales and AI tool renewals, and I moved shared tool logins onto a company admin account. After HR joined I started a Workspace on the company's main domain, ran the Drive migration through May and June, and in July moved that domain onto its own Workspace. I showed HR how to add users. In August the team stopped using Outlook and moved onto Gmail. Company logins and event bookings stay on the admin account. I have Slack admin access now, and I moved the Salesforge account onto that same login so ops can use it.",
     ],
@@ -111,9 +111,9 @@ export const roles: Role[] = [
 export const howIWork = [
   "Every week I read the stand-up notes next to the campaign data. In April that showed the ECP offer failing because of the leads, so I changed the list and left the subject lines alone.",
   "I set up separate sending domains and 13 mailboxes, 30 emails a day each, and I capped LinkedIn at 30 requests a day before I pushed any volume. Bounce stayed at 0.6%.",
-  "I tested on live sequences. One first email replied at 3.9% and the other at 1.0%, so I kept A and dropped B.",
-  "Salesforge showed 0 meetings because they were booked outside it. I counted the meetings from the inbox instead.",
-  "I rolled Zoho CRM out to the team, made sure every event lead went straight in, and trained the SDR to run the daily list.",
+  "I tested on live sequences. One first email replied at 3.9% and the other at 1.0%, about 4 times as often, so I kept the first one.",
+  "Salesforge showed 0 meetings because they were booked outside it. I counted the meetings from the calendar and Zoho CRM instead.",
+  "I rolled Zoho CRM out to the team from 23 to 30 Oct 2026, made sure every event lead went straight in, and trained the SDR to run the daily list.",
 ];
 
 export const whatBroke = [
@@ -145,13 +145,13 @@ export const cases: CaseStudy[] = [
     line: "No CRM, no sending domains and no sequencer when I joined. I set those up and ran them.",
     story: [
       "Team Counsel is a nine-person legal practice in Bengaluru. They work with startups and scale-ups on retainers, fractional general counsel and contracts, in India, the US and the UK. I joined in February 2026 as the first GTM hire, and I report to the founder.",
-      "There was no CRM, no sending domains and no sequencing tool. I checked domains and set up 13 mailboxes across 4 of them, with a daily cap of 30 each. I ran Instantly until mid-June, then moved email and LinkedIn into Salesforge in August. Apollo fed the lists. LinkedIn automation went on from 14 October, still capped at 30 requests a day. In late October I rolled Zoho CRM out to the team, and event leads and landing-page leads go straight in. I gave the SDR daily priorities, and I counted the replies and meetings from the inbox myself.",
-      "Between 11 Aug and 30 Nov 2026 that was 55 replies (15 email, at least 40 on LinkedIn), 22 positive, 18 negative, 15 neutral, 6 meetings booked from cold outbound with 4 held, and 1 paying client. That count is from the inbox. It doesn't include Instantly. In Salesforge, 1,658 of 2,099 contacts were reached, on 3,623 emails, with a 69.3% open rate and a 0.6% bounce. LinkedIn was 778 requests and 209 accepted, 26.9%. Instantly, January to June, was 7,623 emails across 26 campaigns, and 1,372 of those went out before 16 Feb.",
-      "Email replies stayed low, 1.5% on Salesforge email, and most of the replies came from LinkedIn. The founder led the sales calls, so the client is a shared win.",
+      "There was no CRM, no sending domains and no sequencing tool. I set up the sending domains and 13 mailboxes across 4 of them, with a daily cap of 30 each. I ran Instantly until mid-June, then moved email and LinkedIn into Salesforge in August. Apollo fed the lists. LinkedIn automation went live on 14 Oct 2026, capped at 30 requests a day. From 23 to 30 Oct 2026 I rolled Zoho CRM out to the team, and event leads and landing-page leads go straight in. I trained the SDR and I direct the daily list.",
+      "Between 11 Aug and 30 Nov 2026 the inbox count was 55 replies (15 email, at least 40 on LinkedIn), 22 positive, 18 negative and 15 neutral. That count doesn't include Instantly. One of those replies became the first paying client, a Fractional General Counsel client. I sourced the client. The founder led the sales call. Of the 42 meetings held, 17 came from cold outbound. Salesforge, 11 Aug to 16 Nov 2026, had a 69.3% open rate on 3,623 emails. LinkedIn was 778 connection requests and 209 accepted, 26.9%. I've sent 9,874 emails since I joined on 16 Feb 2026.",
+      "Email replies stayed low, 1.5% on Salesforge email, and most of the replies came from LinkedIn.",
     ],
     tags: ["Outbound", "RevOps", "India, US, UK"],
     cover: "salesforge-all-time-email-funnel.png",
-    meta: "Team Counsel, Feb to Nov 2026. First GTM hire, reporting to the founder.",
+    meta: "Team Counsel, from Feb 2026. First GTM hire, working with the founder.",
     note: true,
     shots: [
       shot("outbound-domains-mailboxes.png", "Salesforge mailboxes: 13 in total, all active, 178 emails sent that day. Mailbox names are covered.", "13 mailboxes, all marked active. 178 emails sent that day."),
@@ -174,7 +174,7 @@ export const cases: CaseStudy[] = [
     story: [
       "The sequences were already going out on email and LinkedIn. Each week I read the stand-up notes next to the campaign data and tested on the live sequences, not on drafts.",
       "Early campaigns were getting opens and not many replies. I rewrote them into short emails tied to a trigger, along the lines of a company having closed its last round about N months ago, and I asked for a yes. I split the first email on ECP India Runway Ending, and I split the LinkedIn connection note on US UK New GC. Then I compared segments and put more of the effort on incubators.",
-      "On ECP India Runway Ending, variant A replied at 3.9% and B at 1.0%. On US UK New GC, LinkedIn variant B was accepted at 22.0% and A at 9.5%. Across LinkedIn, 209 of 778 requests were accepted, 26.9%. Incubators India replied at 8.1%, which was 3 of 37. Hand-counted, 12 of 20 ECP replies were positive, 60%.",
+      "On ECP India Runway Ending, variant A replied at 3.9% and B at 1.0%, about 4 times as often. On US UK New GC, LinkedIn variant B was accepted at 22.0% and A at 9.5%. Across LinkedIn, 209 of 778 requests were accepted, 26.9%. Incubators India replied at 8.1%, which was 3 of 37. Hand-counted, 12 of 20 ECP replies were positive, 60%.",
       "The incubator test is only 37 contacts, so I treat 8.1% as something to follow up, not a rule.",
     ],
     tags: ["Testing", "Email", "LinkedIn"],
@@ -219,8 +219,8 @@ export const cases: CaseStudy[] = [
     summary: "I built a few internal tools with AI coding agents so the team didn't have to research accounts by hand.",
     line: "A daily brief, funding alerts and lead tools. I built them with AI coding agents.",
     story: [
-      "Picking who to contact meant reading legal-tech and funding news by hand. I built a GTM intelligence dashboard that researches that news each morning and publishes a brief on an internal site. I announced it on 1 Oct 2026. The team gets a fresh brief every day, and there's no public demo because it's an internal tool.",
-      "On 5 Aug 2026 I added a funding-alert automation that flags recently funded companies when we're choosing accounts. The Founders Room landing page, built 12 to 13 Nov 2026, writes form leads into Zoho CRM.",
+      "Picking who to contact meant reading legal-tech and funding news by hand. I built a GTM intelligence dashboard, with AI coding tools, that researches that news each morning and publishes a brief on an internal site. It went live in October 2026. The team gets a fresh brief every day, and there's no public demo because it's an internal tool.",
+      "In August 2026 I added a funding-alert automation that flags recently funded companies when we're choosing accounts. In November 2026 I built a founder-event landing page whose form writes leads into Zoho CRM. I also set up a Slack channel and automation that sends a company brief for each booked meeting.",
       "ChatbotIDer checks which chatbot and support tools a website runs and exports a CSV lead list. Competitor User Finder finds companies using a competitor's product and exports a lead list. Both are Python and Playwright. I also built a crypto futures research simulator. LSTM, CNN and tree models vote through a weighted ensemble on Binance Futures data, with walk-forward tests, fee and slippage modelling, and hard risk limits. It's paper trading only, in React and TensorFlow.js.",
     ],
     tags: ["Automation", "Built with AI"],
@@ -236,10 +236,10 @@ export const cases: CaseStudy[] = [
     story: [
       "Team Counsel meets founders at ecosystem events: eChai, CEDAT, an India-Germany startup bridge event, and Bengaluru Tech Summit. The meetings weren't turning into a list anyone could follow.",
       "I wrote minutes for each event and turned them into follow-up lists, booked the follow-up calls, and logged every event lead in Zoho CRM. That rule went in on 17 Nov. I also planned the Bengaluru Tech Summit meetings and stall coverage for partnerships, and I wrote go and no-go briefs on two legal-tech partnership offers.",
-      "Before Bengaluru Tech Summit I had followed up 13 event-sourced accounts, and 8 of those meetings were held. At the summit, 18 to 19 Nov, we had 5 confirmed meetings. Some of the follow-ups were no-shows. The SDR sourced part of the event pipeline. The follow-up and the CRM rule were shared work. Since then I've kept up the event follow-ups and handed the partnership follow-ups to a teammate.",
+      "Of the 42 meetings held from 10 Mar to 24 Dec 2026, 20 came from events, including Bengaluru Tech Summit. Some of the follow-ups were no-shows. The SDR sourced part of the event pipeline. The follow-up and the CRM rule were shared work. Since then I've kept up the event follow-ups and handed the partnership follow-ups to a teammate.",
     ],
     tags: ["Events", "Partnerships", "CRM"],
-    coverLabel: "13 accounts",
+    coverLabel: "Events",
     shots: [],
     category: "Events",
   },

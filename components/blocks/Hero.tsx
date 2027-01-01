@@ -72,7 +72,7 @@ export function Hero() {
           I build the outbound and the CRM a sales team runs on, and I work with the founder on GTM, ops and partnerships.
         </p>
         <p className="mt-4 max-w-[68ch] text-[17px] leading-[28px]">
-          I'm the first GTM hire at Team Counsel, a legal practice for startups in Bengaluru. I built that from zero. From March to December 2026 the work booked 46 meetings and held 42, with 39 companies, and it sourced the first paying client. Before that I did sales and partnerships at CoinDCX and Pickcel. I'm looking at Growth and Founder's Office roles.
+          I'm the first GTM hire at Team Counsel, a legal practice for startups in Bengaluru. I built that from zero. From March to December 2026 my pipeline booked 58 meetings and held 52, with 48 companies, and it sourced the first paying client. Before that I did sales and partnerships at CoinDCX and Pickcel. I'm looking at Growth and Founder's Office roles.
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
           <Button asChild>

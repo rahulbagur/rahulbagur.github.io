@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 
 const cells = [
   { value: "9,874", label: "cold emails run since Feb 2026", highlight: false },
-  { value: "46", label: "meetings booked, 42 held, with 39 companies", highlight: false },
+  { value: "58", label: "meetings booked, 52 held, with 48 companies", highlight: false },
   { value: "1", label: "paying client from that outbound", highlight: true },
   { value: "$30M+", label: "monthly trading volume across CoinDCX's Business Partner vertical", highlight: false },
 ];

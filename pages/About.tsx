@@ -18,7 +18,7 @@ export default function About() {
           I'm Rahul. I work on GTM and revenue operations in Bengaluru. Most of the job is lists, sending setup, CRM rules, and the weekly numbers that say whether any of it worked.
         </p>
         <p>
-          At Team Counsel I'm the first GTM hire, and I work with the founder across GTM, ops and partnerships. There was no CRM when I joined. I built the outbound and the CRM, trained the SDR, and counted the meetings from the calendar and the CRM. From 10 Mar to 24 Dec 2026 that was 46 meetings booked and 42 held, with 39 companies. The outbound also sourced the first paying client. There was no admin or IT person when I joined, so I ran the tools and the ops admin until HR took over ops in July. Before that I spent about two years in sales and partnerships at CoinDCX and Pickcel.
+          At Team Counsel I'm the first GTM hire, and I work with the founder across GTM, ops and partnerships. There was no CRM when I joined. I built the outbound and the CRM, trained the SDR, and counted the meetings from the calendar and the CRM. From 10 Mar to 24 Dec 2026 my pipeline booked 58 meetings and held 52, with 48 companies. The outbound also sourced the first paying client. There was no admin or IT person when I joined, so I ran the tools and the ops admin until HR took over ops in July. Before that I spent about two years in sales and partnerships at CoinDCX and Pickcel.
         </p>
         <p>
           When I need a tool that isn't already there, I build it by directing AI coding agents. I debug with them, and I make sure I understand how each part works. That's how the daily research brief and the lead tools got made.
